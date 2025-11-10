@@ -1,0 +1,1 @@
+tagSearchIndex = [{"l":"Example Usage:","h":"class Vehicles.Car","k":"16","u":"Vehicles/Car.html#example-usage--heading"}];updateSearchResults();
